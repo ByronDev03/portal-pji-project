@@ -1,12 +1,12 @@
 <h1 align="center">Portal PJI</h1>
 
-Full-stack web application for a policy subscription platform, handling customer onboarding, identity verification, and payment processing, built with Angular and a Node.js backend using Express.js and TypeScript, with TypeORM and MySQL, containerized with Docker and deployed on AWS EC2.
+Aplicación web full-stack para una plataforma de suscripción de pólizas, que gestiona la incorporación de clientes, la verificación de identidad y el procesamiento de pagos. Está desarrollada con Angular y un backend de Node.js que utiliza Express.js y TypeScript, con TypeORM y MySQL, contenedorizada con Docker y desplegada en AWS EC2.
 
-## Overview
+## Descripción general
 
-Portal PJI is a platform designed to manage customer registration, identity verification, and payment processing for insurance-related services. It provides a structured workflow from onboarding to payment validation.
+Portal PJI es una plataforma diseñada para gestionar el registro de clientes, la verificación de identidad y el procesamiento de pagos para servicios relacionados con seguros. Proporciona un flujo de trabajo estructurado desde la incorporación hasta la validación del pago.
 
-## Tech Stack
+## Tecnologías utilizadas
 
 **Frontend**
 - Angular
@@ -16,7 +16,7 @@ Portal PJI is a platform designed to manage customer registration, identity veri
 - Express.js
 - TypeScript
 
-**Database**
+**Base de datos**
 - MySQL
 - TypeORM
 
@@ -24,44 +24,44 @@ Portal PJI is a platform designed to manage customer registration, identity veri
 - Docker
 - AWS EC2
 
-## Architecture
+## Arquitectura
 
-The application follows a layered architecture:
-- Frontend (Angular) for user interaction
-- Backend (Node.js + Express.js) for API and business logic
-- Database (MySQL) fro persistent storage
-- Docker for containerization
-- AWS EC2 for deployment
+La aplicación sigue una arquitectura por capas:
+- Frontend (Angular) para la interacción con el usuario
+- Backend (Node.js + Express.js) para la API y la lógica de negocio
+- Base de datos (MySQL) para el almacenamiento persistente
+- Docker para la contenedorización
+- AWS EC2 para el despliegue
 
-## Project Structure
+## Estructura del proyecto
 
-The project is organized into separate modules:
+El proyecto está organizado en módulos separados:
 
-**Frontend** → [View documentation](./frontend) <br>
-Handles user interaction, including onboarding, plan selection, and payment flows.  
+**Frontend** → [Ver documentación](./frontend) <br>
+Gestiona la interacción con el usuario, incluidos la incorporación, la selección de planes y los procesos de pago.  
 
-**Backend** → [View documentation](./backend) <br>
-Provides REST APIs, business logic, and integrations for verification and payments.  
+**Backend** → [Ver documentación](./backend) <br>
+Proporciona API REST, lógica de negocio e integraciones para la verificación y los pagos.  
 
-**Database** → [View documentation](./database) <br>
-Manages persistent data with a relational schema designed for scalability.  
+**Base de datos** → [Ver documentación](./database) <br>
+Gestiona los datos persistentes mediante un esquema relacional diseñado para la escalabilidad.  
 
-## Features
+## Características
 
-- Customer registration and management
-- Identity verification workflow
-- Payment processing and tracking
-- Session management
-- REST API integration
+- Registro y gestión de clientes
+- Flujo de trabajo de verificación de identidad
+- Procesamiento y seguimiento de pagos
+- Gestión de sesiones
+- Integración de API REST
 
-## Getting Started
+## Para comenzar
 
-**Run with Docker**
+**Ejecutar con Docker**
 ```bash
 docker-compose up --build
 ```
 
-### Local Development
+### Desarrollo local
 
 **Backend**
 ```Bash
@@ -77,10 +77,10 @@ npm install
 ng serve
 ```
 
-## Deployment
+## Despliegue
 
-The application is containerized using Docker and deployed on AWS EC2.
+La aplicación está contenedorizada con Docker y desplegada en AWS EC2.
 
-## Author
+## Autor
 
 Byron Jorge Ortega Cuenca
