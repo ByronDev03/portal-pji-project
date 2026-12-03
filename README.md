@@ -2,6 +2,18 @@
 
 Aplicación web full-stack para una plataforma de suscripción de pólizas, que gestiona la incorporación de clientes, la verificación de identidad y el procesamiento de pagos. Está desarrollada con Angular y un backend de Node.js que utiliza Express.js y TypeScript, con TypeORM y MySQL, contenedorizada con Docker y desplegada en AWS EC2.
 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Angular-dd0031?logo=angular&logoColor=white" alt="Frontend Angular" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-339933?logo=nodedotjs&logoColor=white" alt="Backend Node.js" />
+  <img src="https://img.shields.io/badge/Framework-Express.js-000000?logo=express&logoColor=white" alt="Framework Express.js" />
+  <img src="https://img.shields.io/badge/Lenguaje-TypeScript-3178c6?logo=typescript&logoColor=white" alt="Lenguaje TypeScript" />
+  <img src="https://img.shields.io/badge/ORM-TypeORM-ea4b71" alt="ORM TypeORM" />
+  <img src="https://img.shields.io/badge/Base%20de%20datos-MySQL-4479a1?logo=mysql&logoColor=white" alt="Base de datos MySQL" />
+  <img src="https://img.shields.io/badge/Contenedores-Docker-2496ed?logo=docker&logoColor=white" alt="Contenedores Docker" />
+  <img src="https://img.shields.io/badge/Cloud-AWS%20EC2-ff9900?logo=amazonaws&logoColor=white" alt="Cloud AWS EC2" />
+</p>
+
 ## Descripción general
 
 Portal PJI es una plataforma diseñada para gestionar el registro de clientes, la verificación de identidad y el procesamiento de pagos para servicios relacionados con seguros. Proporciona un flujo de trabajo estructurado desde la incorporación hasta la validación del pago.
